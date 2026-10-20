@@ -1,0 +1,20 @@
+{
+  "exam": "CCNA 200-301",
+  "time_limit_minutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "domain": "Network Fundamentals",
+      "text": "Which layer of the TCP/IP model is responsible for routing?",
+      "options": ["Application", "Transport", "Internet", "Network Access"],
+      "correct_answer": "Internet"
+    },
+    {
+      "id": 2,
+      "domain": "Automation and Programmability",
+      "text": "Which data format is represented by key-value pairs enclosed in curly braces?",
+      "options": ["XML", "YAML", "JSON", "HTML"],
+      "correct_answer": "JSON"
+    }
+  ]
+}

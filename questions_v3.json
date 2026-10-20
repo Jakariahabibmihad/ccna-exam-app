@@ -1,0 +1,27 @@
+{
+  "exam": "CCNA 200-301 v2.0",
+  "time_limit_minutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "domain": "AI, Network Ops and Management",
+      "type": "single",
+      "text": "When evaluating AI-assisted network operations, which term describes an AI system that can independently execute changes on a network device, rather than just generating configuration text?",
+      "options": ["Generative AI", "Agentic AI", "Predictive Analytics", "Machine Learning"],
+      "correct_answer": ["Agentic AI"]
+    },
+    {
+      "id": 2,
+      "domain": "Network Infrastructure and Connectivity",
+      "type": "multiple",
+      "text": "SCENARIO: An AI assistant recommends shutting down interface G0/1 due to excessive errors. Before approving this action, you review the interface counters. Which TWO command outputs would validate the AI's recommendation of a physical layer cable issue? (Choose two)",
+      "options": [
+        "High number of CRC errors",
+        "High number of Late Collisions",
+        "Interface shows administratively down",
+        "Protocol status is up"
+      ],
+      "correct_answer": ["High number of CRC errors", "High number of Late Collisions"]
+    }
+  ]
+}
